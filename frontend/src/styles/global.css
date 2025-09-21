@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom global styles */
+html,body,#root { height: 100%; }
+:root {
+  --glass: rgba(255,255,255,0.7);
+}
+.card {
+  background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(248,250,252,0.6));
+  box-shadow: 0 10px 25px rgba(124,58,237,0.08);
+  border-radius: 12px;
+}
